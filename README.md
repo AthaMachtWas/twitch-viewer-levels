@@ -2,6 +2,10 @@
 
 *An independent community proposal by Atharya*
 
+**AI transparency**
+
+The original idea and creative direction are mine. ChatGPT assisted me in creating the interactive mockup and translating the content into multiple languages.
+
 Have you ever followed a raid into a tiny channel, stayed for one more game and somehow ended up there every Thursday?
 
 Imagine earning a **Regular** badge when you return on three different days. To someone else, it’s a little badge. To you, it might be a reminder of the night you met your friends.
